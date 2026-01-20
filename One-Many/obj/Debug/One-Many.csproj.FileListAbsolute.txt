@@ -1,0 +1,16 @@
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\One-Many.exe.config
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\One-Many.exe
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\One-Many.pdb
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\EntityFramework.dll
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\EntityFramework.xml
+C:\Users\Administrator\source\repos\One-Many\One-Many\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One-Many.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One-Many.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One-Many.csproj.CopyComplete
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One-Many.exe
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One-Many.pdb
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One_Many.Migrations.InitialCreate.resources
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One-Many.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One_Many.Migrations.AddedColumn.resources
+C:\Users\Administrator\source\repos\One-Many\One-Many\obj\Debug\One_Many.Migrations.ValuesAdded.resources
